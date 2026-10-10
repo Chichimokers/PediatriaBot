@@ -11,6 +11,8 @@ from src.modules.aiodl import aio
 from src.modules.makezip import compress
 from flask import Flask
 from threading import Thread
+import utils.transport
+import utils.session
 bot: Client = Client(
     name=NAME,
     api_hash=HASH,
